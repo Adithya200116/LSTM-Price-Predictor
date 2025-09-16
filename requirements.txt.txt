@@ -1,0 +1,14 @@
+pandas
+numpy
+yfinance
+scikit-learn
+matplotlib
+ta
+nltk
+snscrape
+tensorflow>=2.10
+joblib
+gym
+stable-baselines3
+torch
+transformers   # optional (if you want transformer-based sentiment)
